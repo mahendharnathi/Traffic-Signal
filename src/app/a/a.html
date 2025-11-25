@@ -1,0 +1,15 @@
+<div class="main">
+<div class="signal-container">
+  <div class="signal-box">
+    <div class="light red" [class.active]="currentLight === 'red'"></div>
+    <div class="light yellow" [class.active]="currentLight === 'yellow'"></div>
+    <div class="light green" [class.active]="currentLight === 'green'"></div>
+  </div>
+
+  <div class="buttons">
+    <button (click)="changeLight()">Manual Change</button>
+    <button (click)="startAuto()">Start Auto</button>
+    <button (click)="stopAuto()">Stop Auto</button>
+  </div>
+</div>
+</div>
